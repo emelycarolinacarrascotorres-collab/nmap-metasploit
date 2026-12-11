@@ -1,4 +1,4 @@
-# practica-4-nmap-metasploit
+# nmap-metasploit
 
 ![CVE](https://img.shields.io/badge/CVE-2010--2075-red)
 ![Severidad](https://img.shields.io/badge/severidad-cr%C3%ADtica-red)
